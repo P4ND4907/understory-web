@@ -1,0 +1,14 @@
+name: Something is wrong
+description: A bug, a glitch or a slowdown
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened?, description: What did you see, and what did you expect? Drag a screenshot or clip in here. }
+    validations: { required: true }
+  - type: input
+    id: day
+    attributes: { label: Colony day and number of ants, placeholder: Day 12, 180 ants }
+  - type: input
+    id: device
+    attributes: { label: Device and browser, placeholder: Windows, RTX 3060, Chrome }

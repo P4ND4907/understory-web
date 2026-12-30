@@ -1,0 +1,29 @@
+# Understory
+
+A living ant colony on a forest floor, in your browser. Every ant decides for itself, and no two colonies grow the same way.
+
+A lone queen lands, digs in and raises her first workers. They forage along scent trails, dig rooms, farm aphids, fight beetles and rival ants, and learn from what happens to them. Around them live jumping spiders, a mantis, dragonflies, orb weavers that spin real webs thread by thread, bumblebees, fireflies, and a pond with its own life.
+
+<p><img src="screenshots/forest-floor.jpg" width="99%" alt="The forest floor with fallen leaves, moss and a ladybird"><br><img src="screenshots/orb-weaver.jpg" width="49%" alt="An orb weaver in her web"> <img src="screenshots/dragonfly.jpg" width="49%" alt="A dragonfly on a rush"> <img src="screenshots/pond.jpg" width="49%" alt="A water strider on the pond"> <img src="screenshots/firefly.jpg" width="49%" alt="A firefly at night"></p>
+
+## Play
+
+**[Play it now in your browser](https://p4nd4907.github.io/understory-web/)**, or download **index.html** and open it in Chrome or Edge (other recent browsers should work too). There is nothing to install and nothing is sent anywhere: your colony is saved only in your own browser.
+
+A computer with a graphics card gives the best picture. It also runs on recent phones.
+
+| Do this | To |
+|---|---|
+| Drag, scroll or pinch | Look around |
+| Tap an animal | Follow it |
+| Nest | See inside the ground |
+| Fly | Go anywhere yourself |
+| More | Seasons, weather, highlights, settings |
+
+## Tell me what you think
+
+Bug reports and ideas are very welcome: open an **Issue** and pick a form. A screenshot and your colony's day number help a lot.
+
+## Licence
+
+Free to download, play and share as it is, with credit, not for sale. See [LICENSE.md](LICENSE.md). The source code is not included. Parts made by others are listed in [THIRD-PARTY.md](THIRD-PARTY.md).
