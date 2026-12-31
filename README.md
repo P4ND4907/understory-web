@@ -4,7 +4,7 @@ A living ant colony on a forest floor, in your browser. Every ant decides for it
 
 A lone queen lands, digs in and raises her first workers. They forage along scent trails, dig rooms, farm aphids, fight beetles and rival ants, and learn from what happens to them. Around them live jumping spiders, a mantis, dragonflies, orb weavers that spin real webs thread by thread, bumblebees, fireflies, and a pond with its own life.
 
-<p><img src="screenshots/forest-floor.jpg" width="99%" alt="The forest floor with fallen leaves, moss and a ladybird"><br><img src="screenshots/orb-weaver.jpg" width="49%" alt="An orb weaver in her web"> <img src="screenshots/dragonfly.jpg" width="49%" alt="A dragonfly on a rush"> <img src="screenshots/pond.jpg" width="49%" alt="A water strider on the pond"> <img src="screenshots/firefly.jpg" width="49%" alt="A firefly at night"></p>
+<p><img src="screenshots/forest-floor.jpg" width="99%" alt="Ants bringing food home over the forest floor"><br><img src="screenshots/nest.jpg" width="49%" alt="A cut through the nest"> <img src="screenshots/fungus-garden.jpg" width="49%" alt="A leafcutter queen on her fungus garden"> <img src="screenshots/shield-bug.jpg" width="49%" alt="A green shield bug on a rush"> <img src="screenshots/firefly.jpg" width="49%" alt="A firefly at night"> <img src="screenshots/orb-weaver.jpg" width="49%" alt="An orb weaver in her web"> <img src="screenshots/dragonfly.jpg" width="49%" alt="A dragonfly on a rush"> <img src="screenshots/pond.jpg" width="49%" alt="A water strider on the pond"></p>
 
 ## Play
 
